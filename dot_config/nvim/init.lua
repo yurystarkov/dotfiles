@@ -47,7 +47,6 @@ vim.pack.add({
   'https://github.com/kana/vim-textobj-line',
   'https://github.com/kana/vim-textobj-lastpat',
   'https://github.com/sheerun/vim-polyglot',
-  'https://github.com/sheerun/vim-polyglot',
   'https://github.com/glts/vim-textobj-comment',
   'https://github.com/terryma/vim-expand-region',
   'https://github.com/tommcdo/vim-lion',
